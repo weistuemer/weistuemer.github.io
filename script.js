@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // und Detailangaben kommen in Häppchen (daten/d_NNN.json) – zuerst die Häppchen,
     // die gerade angezeigt werden, danach der Rest im Hintergrund.
     const PAGE = 50;                 // so viele Einträge pro "Mehr anzeigen"
-    const VERSION = "0.92"; // Datenversion (Kartenumbau 0.9.3 ändert keine Daten)
+    const VERSION = "0.93"; // Datenversion (0.9.3: Dubletten bestätigt, Üsingen/Jesingen korrigiert)
     let nChunks = 0, nChunksGeladen = 0;
     const chunkPromises = {};
     let currentList = [], shown = 0, currentHighlight = null;
@@ -441,7 +441,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 </div>
                 <div class="result-details">
                     ${entry.edition && entry.edition.stelle ? `<p>Quelle: ${entry.edition.stelle}${entry.nr_edition ? ' (Nr. ' + esc(entry.nr_edition) + ')' : ''}</p>` : ''}
-                    ${entry.dublette_von ? (entry.quelle === 'Hardt' ? `<p><i>Dublette: Hardt übernimmt dieses Stück aus ${entry.dublette_von}.</i></p>` : `<p><i>Dublette: Text weitgehend identisch mit ${entry.dublette_von} (automatisch erkannt, ungeprüft).</i></p>`) : ''}
+                    ${entry.dublette_von ? (entry.quelle === 'Hardt' ? `<p><i>Dublette: Hardt übernimmt dieses Stück aus ${entry.dublette_von}.</i></p>` : `<p><i>Dublette: Text weitgehend identisch mit ${entry.dublette_von} (${(entry.dublette_typ || '').indexOf('(geprüft') >= 0 ? 'bestätigt' : 'automatisch erkannt, ungeprüft'}).${entry.dublette_vorlagentyp ? ' Vorlagen: ' + esc(entry.dublette_vorlagentyp) + (entry.dublette_vorlagentyp_sicherheit && entry.dublette_vorlagentyp_sicherheit !== '-' ? ' (Sicherheit: ' + esc(entry.dublette_vorlagentyp_sicherheit) + ')' : '') + '.' : ''}</i></p>`) : ''}
                     ${(!entry.dublette_von && !entry.ueberschneidung_mit && entry.dub_ids && entry.dub_ids.length) ? `<p><i>Dieses Stück steht auch in: ${entry.dub_ids.map(i => idMap[i] ? esc((idMap[i].edition && idMap[i].edition.stelle) || idMap[i].titel) : '').filter(Boolean).join('; ')} (automatisch erkannt, ungeprüft).</i></p>` : ''}
                     ${entry.ueberschneidung_mit ? `<p><i>Teilweise Überschneidung mit ${entry.ueberschneidung_mit} (Textübereinstimmung ${Math.round((entry.ueberschneidung_anteil || 0) * 100)} %, automatisch erkannt, ungeprüft).</i></p>` : ''}
                     ${entry.koordinaten_status && entry.koordinaten_status !== 'automatisch' ? `<p><i>Koordinate: ${entry.koordinaten_status}.</i></p>` : ''}
