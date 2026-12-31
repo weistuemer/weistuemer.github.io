@@ -1,3 +1,0 @@
-Wein: N=626 beobachtet 71.7 % | Zufall 50.3 % (46.3–53.9), keine von 500 erreicht den Wert: True
-Haus: N=539 beobachtet 80.0 % | Zufall 50.7 % (47.1–55.4), keine von 500 erreicht den Wert: True
-geschrieben: output/figures/snct_permutation.png

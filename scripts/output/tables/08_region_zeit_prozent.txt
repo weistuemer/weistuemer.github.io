@@ -1,4 +1,0 @@
-Wein Weistümer mit Jahr und Region: 686
-Haus Weistümer mit Jahr und Region: 572
-Wein Belegdichte und Diphthonganteil: rho=0.10, p=0.58, Jahrzehnte=32
-Haus Belegdichte und Diphthonganteil: rho=-0.07, p=0.73, Jahrzehnte=31
