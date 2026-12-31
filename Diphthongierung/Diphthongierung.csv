@@ -8,7 +8,7 @@ W0006;2;Alflen;ggf Alf;50,176959;7,040473;1507;1507;WMD;WMD;ei;au
 W0007;3;Alken (Mosel);;50,245833;7,448611;1750;1578 Abschrift 18. Jh.;WMD;WMD;ei;
 W0008;4;Allensbach bei Reichenau;;47,72;9,07;1397;1397;WOD;Schwaben;;
 W0009;6;Allerheim;;48,84455;10,61892;1353;1353;WOD;Schwaben;ei;au
-W0010;1;Alsenzbruck;Alsenbrück-Langmeil;49,565;7,881944;1507;1507;MDT;MDT;ei;au
+W0010;1;Alsenzbruck;Alsenbrück-Langmeil;49,565;7,881944;1507;1507;WMD;MDT;ei;au
 W0011;4;Altenbruch, Lüdigwort, Nordleda;;53,823983;8,774089;1439;1439;NDT;Niedersachsen;;u
 W0012;3;Altenhaslau;Altenhaßlau (Linsengericht);50,18973;9,19425;1354;1354;MDT;Hessen;ei;
 W0013;3;Altenhaslau;Altenhaßlau (Linsengericht);50,18973;9,19425;1461;1461;MDT;Hessen;ei;au
@@ -18,7 +18,7 @@ W0017;5;Altheim Beckwiler;;49,172333;7,312174;NN;NN;WMD;WMD;i;
 W0018;1;Altorf;;47,311661;8,722229;1439;1439;CH;CH;;u
 W0019;1;Altregensperg;;47,428571;8,48202;1456;1456;CH;CH;i;u
 W0020;4;Altstetten;;47,38753;8,485842;1429;1429;CH;CH;i;u
-W0021;1;Alzey;;49,751667;8,116111;1589;1589;MDT;MDT;i;au
+W0021;1;Alzey;;49,751667;8,116111;1589;1589;WMD;MDT;i;au
 W0022;4;Alzey, siebzehn Dörfer;;49,751667;8,116111;1450;15. Jh;WMD;WMD;i;u
 W0023;4;Ammertzswiller;Ammertsweiler (Mainhardt);47,688889;7,167222;1576;1576;Elsass;Elsass;;
 W0024;2;Andernach;;50,43972222;7,401666667;1498;1498;WMD;WMD;;
@@ -32,7 +32,7 @@ W0032;6;Armorbach;;49,643261;9,21899;1395;1395;MDT;Franken;;u
 W0033;1;Artoltzheim Artelsheim;Artolsheim;48,208611;7,573333;1320;1320;Elsass;Elsass;i;
 W0034;2;Arweiler;;50,54;7,090556;1400;1400;WMD;WMD;i;
 W0035;2;Arweiler;;50,54;7,090556;NN;NN;WMD;WMD;i_ei;
-W0036;1;Arzbach an der Lahn bei Ems;;50,38;7,75;1694;1694;MDT;MDT;i_ei;au
+W0036;1;Arzbach an der Lahn bei Ems;;50,38;7,75;1694;1694;WMD;MDT;i_ei;au
 W0037;4;Aspach;;47,64;7,23;1420;1420;Elsass;Elsass;i;
 W0038;6;Aspach;;48,41;13,21;NN;NN;OOD;Baiern;;au
 W0039;1;Aspizheim Gauspizheim bei Alzey;Aspisheim;49,9075;7,982222;1500;1500;WMD;WMD;ei;au
@@ -64,12 +64,12 @@ W0064;4;Basel;;47,55814;7,58769;1260;1260-1262;CH;CH;i;u
 W0065;4;Basserstorf;;47,44;8,63;1400;um 1400;CH;CH;i;u
 W0066;3;Beber (zwischen Hülsede und Hamelspringe);;52,22;9,38;1659;1659;NDT;Niedersachsen;;au
 W0067;4;Beber Holzartikel;;;;1572;1572;NDT;Niedersachsen;;u
-W0068;1;Becheln bei Braubach;;50,293036;7,717928;1541;1541;MDT;MDT;;au
+W0068;1;Becheln bei Braubach;;50,293036;7,717928;1541;1541;WMD;MDT;;au
 W0069;5;Behlenheim;;48,663611;7,6075;1550;16. Jh.;Elsass;Elsass;ei;
 W0070;3;Behrungen;Behrungen Grabfeld;50,41;10,414444;1782;1782;MDT;Thüringen;ei;
 W0071;3;Behrungen bei Mellrichstadt;;50,41;10,41;NN;NN;MDT;Thüringen;;
-W0072;5;Bellheim;;49,19805556;8,279166667;1565;1565;MDT;MDT;;
-W0073;1;Bendorf (bei Sayn);;50,429722;7,570278;1671;1671;MDT;MDT;i_ei;au
+W0072;5;Bellheim;;49,19805556;8,279166667;1565;1565;WMD;MDT;;
+W0073;1;Bendorf (bei Sayn);;50,429722;7,570278;1671;1671;WMD;MDT;i_ei;au
 W0074;3;Benker Heide;Flierich;51,588889;7,804722;NN;NN;NDT;Westfalen;;u
 W0075;2;Benrod (an der Saar);Lampaden;49,648611;6,701944;1599;1599;WMD;WMD;;au
 W0076;6;Benzenzimmern bei Nördlingen;;48,890156;10,436846;1450;1450;WOD;Schwaben;;au
@@ -99,7 +99,7 @@ W0099;1;Birmenstorf und Urdorf;;47,35444;8,437779;1347;1347;CH;CH;i;u_au
 W0100;3;Bischofsheim;;50,148889;8,805;1460;1460;MDT;Hessen;i;u
 W0101;5;Bischofsheim;;49,989028;8,355;1503;1503;MDT;Hessen;ei;au
 W0102;6;Blasweiler (zwischen Altenahr und Laacher See);;50,471752;7,103652;NN;NN;WMD;WMD;ei;
-W0103;1;Bleidenstatt;;50,138889;8,1375;1509;1509;WMD;WMD;ei;
+W0103;1;Bleidenstatt;;50,138889;8,1375;1509;1509;MDT;WMD;ei;
 W0104;1;Blenich = Planich bei Kreuznach;;49,862498;7,912009;1450;15. Jh.;WMD;Baden;i;
 W0105;4;Bliggenstorf;;47,2;8,5;1381;1381;CH;CH;;u
 W0106;6;Bobingen bei Augsburg;;48,266667;10,816667;1316;1316;WOD;Schwaben;i;
@@ -206,7 +206,7 @@ W0210;2;Dörrebach (Hundsrück) bei Stromberg;;49,945278;7,720556;1508;1508;WMD;
 W0211;1;Dörsdorf;Dörsdorf;50,247439;8,010325;1523;1523;MDT;MDT;ei;
 W0212;3;Dorweiler;;50,79;6,68;NN;NN;WMD;Moselfränkisch;;
 W0213;2;Dreiborn;Dreiborn (Schleiden);50,545556;6,409722;1419;1419;WMD;WMD;ei;au
-W0214;6;Dreieich;;50,01888889;8,696111111;1338;1338;WMD;WMD;;u
+W0214;6;Dreieich;;50,01888889;8,696111111;1338;1338;MDT;WMD;;u
 W0215;2;Dreis bei Wittlich;;49,941008;6,817278;1453;1453;WMD;WMD;;au
 W0216;2;Dreys;;49,941008;6,817278;1588;1588;WMD;WMD;ei;
 W0217;2;Dreys (Mosel);;49,941;6,818;1588;1588;WMD;WMD;ei;au
@@ -216,7 +216,7 @@ W0220;2;Duckweiler (bei Gillenbeuren Mosel);;50,251944;6,7825;1550;16. Jh.;WMD;W
 W0221;3;Dünchenheim;Düngenheim;50,25852;7,16833;1521;1521;WMD;WMD;i_ei;au
 W0222;5;Duntzenheim;;48,712222;7,535;1438;1438;Elsass;Elsass;i;
 W0223;5;Düppigheim;;48,52861111;7,593611111;1528;1528;Elsass;Elsass;;
-W0224;1;Dürkheim;Bad Dürkheim;49,459444;8,168056;1530;1530;MDT;MDT;i_ei;u
+W0224;1;Dürkheim;Bad Dürkheim;49,459444;8,168056;1530;1530;WMD;MDT;i_ei;u
 W0225;5;Durningen;;48,683056;7,5675;NN;NN;Elsass;Elsass;ei;
 W0226;5;Ebernburg;;49,809502;7,833362;1567;1567;WMD;WMD;ei;au
 W0227;5;Ebersheimmuenster;;48,311111;7,524167;1612;1612;Elsass;Elsass;i_ei;au
@@ -227,23 +227,23 @@ W0231;3;Edingen (bei Echternach);;49,8151;6,48911;1588;1588;WMD;WMD;i_ei;au
 W0232;2;Edisheim;Idesheim;49,874722;6,573333;1518;1518;WMD;WMD;i_ei;
 W0233;1;Egeri;Oberägeri;47,136104;8,613887;1350;14.Jh.;CH;CH;i;
 W0235;4;Egisheim;;48,043056;7,305833;1508;1508;Elsass;Elsass;i;
-W0236;4;Egringen;;47,663704;7,59633;NN;NN;CH;CH;i;u
+W0236;4;Egringen;;47,663704;7,59633;NN;NN;WOD;CH;i;u
 W0237;6;Ehringen bei Nördlingen;;48,877778;10,473889;1484;1484;WOD;Schwaben;ei;au
 W0238;6;Eibelstadt;;49,72388889;10,00083333;1396;1396;MDT;Franken;ei;au
 W0239;2;Eidenborn Falscheid (Saar);;49,39145;6,90512;1564;1564;WMD;WMD;ei;au
 W0240;2;Eidinger Eller (Mosel);Ediger-Eller;50,098056;7,150833;1550;16. Jh.;WMD;WMD;ei;au
-W0241;3;Eikel;;52,31;8,23;1500;um 1500;NDT;Westfalen;;au
+W0241;3;Eikel;Eickel (Herne);51,533;7,160;1500;um 1500;NDT;Westfalen;;au
 W0242;1;Einsiedeln;;47,128055;8,743058;1493;1493;CH;CH;i;u
 W0243;5;Eisenberg (bei Grünstadt und Ramsen);;49,561389;8,0725;1656;1656;WMD;WMD;ei;au
 W0244;3;Eisenhausen (zwischen Marburg und Siegen);;50,841389;8,474722;1485;1485;MDT;Hessen;;au
 W0245;1;Ekbolzheim;Ekbolzheim;48,578889;7,689722;1532;1532;Elsass;Elsass;ei;au
-W0246;3;Elbermark (zwischen Wolfhagen und Fritzlar);;51,222;9,2;1440;1440;MDT;Hessen;;u
+W0246;3;Elbermark (zwischen Wolfhagen und Fritzlar);;51,222;9,2;1440;1440;NDT;Hessen;;u
 W0247;4;Eldagsen (bei Hannover);;52,170833;9,658333;1557;1557;NDT;Niedersachsen;;au
 W0248;1;Elhalden (Ehlhalten) Nithusen;;50,174992;8,368401;1482;1482;MDT;MDT;i;
 W0249;6;Ellenz;;50,114167;7,233889;1450;Abschrift 15. Jh.;WMD;WMD;i;
 W0250;2;Ellenz (Mosel);;50,114167;7,233889;1644;1644;WMD;WMD;ei;
 W0251;1;Ellikon;;47,564442;8,82583;NN;NN;CH;CH;i;u
-W0252;1;Ellstatt bei Türkheim und Oggersheim;;48,086389;7,280556;NN;NN;Elsass;Elsass;;
+W0252;1;Ellstatt bei Türkheim und Oggersheim;Ellerstadt;49,463;8,259;NN;NN;WMD;Elsass;;
 W0253;1;Embrach;;47,510278;8,593334;1518;1518;CH;CH;i;u
 W0254;4;Embrach;;47,510278;8,593334;NN;NN;CH;CH;i;u
 W0255;4;Emlingen Wiltersdorf Tagsdorf östl von Altkirch;;47,623611;7,291111;1420;1420;Elsass;Elsass;i;u
@@ -279,7 +279,7 @@ W0285;1;Euchhofen;Eichhoffen;48,383611;7,441667;NN;NN;Elsass;Elsass;ei;
 W0286;3;Everloh;;52,335;9,604444444;1605;1605;NDT;Niedersachsen;;
 W0287;2;Faha;;49,525933;6,486139;1462;1462;WMD;WMD;ei;
 W0288;2;Faha;;49,525933;6,486139;1529;1529;WMD;WMD;ei;au
-W0289;5;Fahr Ginnersdorf Wolfendorf;;50,454213;7,426383;1494;1494;MDT;MDT;ei;
+W0289;5;Fahr Ginnersdorf Wolfendorf;;50,454213;7,426383;1494;1494;WMD;MDT;ei;
 W0290;6;Faid;;50,144722;7,119167;1580;1580;WMD;WMD;ei;au
 W0291;2;Fankel;Bruttig-Fankel;50,131389;7,231667;1459;1459;WMD;WMD;ei;
 W0292;6;Fankel;;50,131389;7,231667;1446;1446;WMD;WMD;ei;au
@@ -293,7 +293,7 @@ W0300;2;Filzen (Hochwald);;49,6736;6,5632;1598;1598;WMD;WMD;ei;
 W0301;1;Fischbach, Waldfischbach bei Türkheim;;49,284586;7,652663;1536;1536;WMD;WMD;ei;au
 W0302;1;Fischingen;;47,649722;7,599722;1415;1415;WOD;Schwarzwald;i;u
 W0303;1;Flaach bei Andelfingen;;47,57666;8,609438;NN;NN;CH;CH;i;u
-W0304;4;Flacht;;50,345278;8,050278;1462;1462;WMD;WMD;ei;
+W0304;4;Flacht;;50,345278;8,050278;1462;1462;MDT;WMD;ei;
 W0305;6;Flamersheim;;50,623056;6,851389;NN;NN;WMD;WMD;i_ei;
 W0306;2;Flamersheim (bei Münstereifel);;50,623056;6,851389;NN;NN;WMD;WMD;ei;
 W0307;3;Flieden;;50,423056;9,565833;1442;1442;MDT;Hessen;i_ei;
@@ -301,7 +301,7 @@ W0308;1;Fossenhelde;;50,370833;8,015833;1444;1444;MDT;MDT;ei;au
 W0309;1;Fossenhelde = Fuchshöhe bei Diez;;50,370833;8,015833;1383;1383;MDT;MDT;ei;
 W0310;3;Franken, ordnung des Kampfrechts am Landgericht zu Franken;Würzburg;49,794;9,929;1609;1609;MDT;Franken;;au
 W0311;1;Frankenstein (bei Darmstadt Zwingenberg);;49,793152;8,668242;NN;NN;MDT;MDT;ei;
-W0312;6;Frankfurt;;50,110556;8,682222;NN;NN;WMD;WMD;ei;
+W0312;6;Frankfurt;;50,110556;8,682222;NN;NN;MDT;WMD;ei;
 W0313;2;Frauenberg (bei Zülpich);;50,684167;6,738889;1559;1559;WMD;WMD;;au
 W0314;4;Frauenfeld;;47,55606;8,89795;NN;NN;CH;CH;;
 W0315;6;Frechen (bei Köln);;50,913333;6,813889;NN;NN;WMD;WMD;i_ei;
@@ -321,7 +321,7 @@ W0328;6;Geisfeld (bei Hermeskeil);;49,715746;6,956416;1607;1607;WMD;WMD;ei;au
 W0329;1;Geispolzheim;Geispizheim;48,515;7,646389;NN;NN;Elsass;Elsass;ei;
 W0330;4;Geisweiler Kanton Hochfelden;;48,788056;7,505;1550;16. Jh.;Elsass;Elsass;;
 W0331;2;Gemünden (an der Simmer);Gemünden (Hunsrück);49,894444;7,4775;NN;NN;WMD;WMD;ei;au
-W0332;5;Gensheim Ginsheimb;;49,97;8,345;NN;NN;WMD;WMD;ei;
+W0332;5;Gensheim Ginsheimb;;49,97;8,345;NN;NN;MDT;WMD;ei;
 W0333;2;Genzingen;;49,898056;7,928056;NN;NN;WMD;WMD;ei;
 W0334;4;Genzingen;;49,898056;7,928056;1491;1491;WMD;WMD;i;u
 W0335;4;Genzingen;;49,898056;7,928056;NN;NN;WMD;WMD;ei;au
@@ -402,7 +402,7 @@ W0411;3;Heidenheim;Wassertrüdingen;49,041111;10,597222;1482;1482;MDT;Franken;ei
 W0412;6;Heidenheim Kloster Anhausen;;48,6178;10,15042;1526;1526;WOD;Franken;ei;
 W0413;3;Heigenfeld (bei Dietershausen);;50,505556;9,795278;1453;1453;MDT;Hessen;i;u
 W0414;1;Heiligenberg;;48,538056;7,39;1485;1485;Elsass;Elsass;i;
-W0415;1;Heimbach Weiss Gladbach (bei Koblenz);;50,450455;7,538711;1630;1630;MDT;MDT;ei;au
+W0415;1;Heimbach Weiss Gladbach (bei Koblenz);;50,450455;7,538711;1630;1630;WMD;MDT;ei;au
 W0416;4;Heimersheim;;49,763292;8,083943;1413;1413;WMD;Elsass;ei;au
 W0417;4;Heimsbrunn bei Mühlhausen;;47,726667;7,226389;1301;14. Jh. Anfang;Elsass;Elsass;i;u
 W0418;3;Heimwald;Hämeler Wald;52,35;10,083333;NN;NN;NDT;Niedersachsen;;au
@@ -485,7 +485,7 @@ W0495;4;Issenheim;;47,9025;7,253889;1382;1382;Elsass;Elsass;i;u
 W0496;6;Istein Huttingen am Rhein;;47,673434;7,548832;NN;NN;WOD;Schwarzwald;i;
 W0497;2;Ittel;;49,87036;6,5905;1561;1561;WMD;WMD;i;
 W0498;1;Ütenheim;Ittenheim;48,604167;7,594444;1550;16. Jh.;Elsass;Elsass;i;
-W0499;6;Itter;;51,206;8,945;1765;1765;WMD;WMD;;
+W0499;6;Itter;;51,206;8,945;1765;1765;NDT;WMD;;
 W0500;6;Itzlingen bei Schneidheim;;48,905126;10,356232;1625;1625;WOD;Schwaben;ei;au
 W0501;4;Jebsheim bei Colmar;;48,123611;7,476667;1590;16. Jh. Ende;Elsass;Elsass;i;
 W0502;4;Kaisers Dinghof Egissheim;Eguisheim;48,043056;7,305833;1559;1559;Elsass;Elsass;ei;
@@ -507,13 +507,13 @@ W0517;3;Keuchen;;50,26;8,84;1401;15. Jh. Anfang;MDT;Hessen;;
 W0518;4;Kienzheim bei Sigolsheim;;48,136111;7,286111;1597;1597-1734;Elsass;Elsass;ei;au
 W0519;1;Kilchberg Kirchberg Grafschaft Toggenburg;;47,400001;9,033339;1515;1515;CH;CH;;u
 W0520;5;Kintzheim;;48,254444;7,396667;NN;NN;Elsass;Elsass;i;au
-W0521;1;Kirburg bei Bad Marienberg;;50,6775;7,923333;1582;1582;MDT;MDT;;au
+W0521;1;Kirburg bei Bad Marienberg;;50,6775;7,923333;1582;1582;WMD;MDT;;au
 W0522;6;Kirchheim am Neckar bei Besigheim;;49,043889;9,146389;1497;1497;WOD;Schwaben;;au
 W0523;1;Kirchzarten;;47,96499;7,95708;1395;1395;WOD;Schwarzwald;i;u
 W0524;6;Kirchzell;;49,616667;9,183333;1395;1395;MDT;Franken;i;
 W0525;2;Kirst Thirn (Mosel);Sehl;50,137509;7,178649;NN;NN;WMD;WMD;ei;
 W0527;5;Klein Nidesheim Utzelsheim Bobenheim (bei Worms und Frankenthal);;49,587778;8,322778;NN;NN;WMD;WMD;ei;au
-W0528;4;Kleinbieberau;;49,758611;8,766389;1481;1481;WMD;WMD;;au
+W0528;4;Kleinbieberau;;49,758611;8,766389;1481;1481;MDT;WMD;;au
 W0529;1;Kleinfrankenheim;;48,656667;7,567778;NN;NN;Elsass;Elsass;ei;
 W0530;5;Kleinfrankenheim (bei Truchersheim);;48,656667;7,567778;1307;1307;Elsass;Elsass;i_ei;
 W0532;1;Kleinkembs;;47,6881;7,5234;1350;1350;WOD;Schwarzwald;i;u
@@ -534,7 +534,7 @@ W0546;5;Koellikon;Köllikon;47,33604;8,02417;1401;15. Jh. Anfang;CH;CH;i;u
 W0547;2;Köllerthal;Köllerbach;49,296944;6,905833;NN;NN;WMD;WMD;i;
 W0548;2;Köln;;50,93805556;6,956944444;1375;1375;WMD;WMD;;
 W0549;2;Königreich (Saar bei Horchweiler);ggf. Merchweiler;49,360278;7,06;1550;1550;WMD;WMD;ei;au
-W0550;4;Königstein;;50,183125;8,463541667;NN;NN;WMD;WMD;i;
+W0550;4;Königstein;;50,183125;8,463541667;NN;NN;MDT;WMD;i;
 W0551;2;Krahnenforst (bei Münstereifel);Neukirchen (Rheinbach);50,5888;6,92834;1586;1586;WMD;WMD;ei;au
 W0552;6;Kretz bei Andernach;;50,395833;7,361667;NN;NN;WMD;WMD;ei;
 W0553;6;Kreuzwertheim am Main;;49,766389;9,515;1449;1449;MDT;Franken;i_ei;
@@ -552,7 +552,7 @@ W0564;1;Kyburg bei Zürich;;47,4571;8,74445;1505;vor 1506;CH;CH;;u
 W0565;6;Kyllburg (an der Kyll);;50,041944;6,594722;NN;NN;WMD;WMD;ei;
 W0566;2;Lampaden;;49,648611;6,701944;NN;NN;WMD;WMD;ei;au
 W0567;5;Lampersloch;;48,958333;7,816667;NN;NN;Elsass;Elsass;ei;
-W0568;4;Lampertheim;;49,594167;8,467083;1571;1571;WMD;WMD;i_ei;
+W0568;4;Lampertheim;;49,594167;8,467083;1571;1571;MDT;WMD;i_ei;
 W0569;1;Landau;;49,199444;8,123056;1295;1295;WMD;Elsass;;
 W0570;1;Landsberg (bei Heppenheim);;49,641528;8,645;1430;1430;MDT;Schwarzwald;ei;
 W0572;1;Langenerchingen Landorf Mülheim bei Frauenfeld;;47,5638;8,9079;NN;NN;CH;CH;ei;
@@ -578,24 +578,24 @@ W0591;6;Leiwen (Mosel);;49,821111;6,881389;1546;1546;WMD;WMD;ei;
 W0592;3;Lengfurt;;49,81;9,603889;1448;1448;MDT;Franken;i_ei;
 W0593;2;Leningenaltorf (Saar);Leiningen (Saar);50,133333;7,570278;NN;NN;WMD;WMD;ei;
 W0594;2;Leye (Mosel/Eifel);Koblenz-Lay;50,321111;7,539722;1555;1555;WMD;WMD;ei;
-W0595;3;Lichenrode;;51,02;9,59;1388;1388;MDT;Hessen;;
+W0595;3;Lichenrode;Lichenroth;50,420;9,313;1388;1388;MDT;Hessen;;
 W0596;6;Liebenau;;47,936667;12,9325;NN;NN;OOD;Baiern;;
 W0597;2;Liesdorf (Saar);;49,3025;6,758889;1458;1458;WMD;WMD;ei;u_au
 W0598;5;Limburg;Kloster Limburg;49,456851;8,145547;1448;1448;WMD;WMD;i;u
-W0599;1;Limburg an der Lahn;;50,38333333;8,066666667;1720;1720;WMD;WMD;ei;
-W0600;1;Limburg an der Lahn;;50,38333333;8,066666667;1374;1374;WMD;WMD;ei;
+W0599;1;Limburg an der Lahn;;50,38333333;8,066666667;1720;1720;MDT;WMD;ei;
+W0600;1;Limburg an der Lahn;;50,38333333;8,066666667;1374;1374;MDT;WMD;ei;
 W0601;5;Limersheim;;48,456111;7,644167;NN;NN;Elsass;Elsass;ei;
 W0602;5;Lingenfeld;;49,24537;8,34442;1515;1515;WMD;WMD;ei;au
 W0603;1;Linz am Rhein Nonnenkloster;;50,568611;7,283056;1501;16. Jh. Anfang;WMD;WMD;i;
 W0604;4;Logenheim;Logelheim;48,021389;7,408056;1404;1404;Elsass;Elsass;i;u
-W0605;3;Lohmar;;50,82;7,22;1570;1570;NDT;Westfalen;i;
+W0605;3;Lohmar;;50,82;7,22;1570;1570;WMD;Westfalen;i;
 W0606;3;Lohr;;49,99;9,58;1450;1425–1457;MDT;Franken;;au
 W0607;5;Lohr (Elsass);;48,8575;7,243611;NN;NN;Elsass;Elsass;i;
 W0608;2;Lommersum (bei Zülpich);;50,709444;6,796667;NN;NN;WMD;WMD;;au
 W0609;1;Lörrach;;47,615556;7,661389;NN;NN;WOD;Schwarzwald;i;
 W0610;1;Lorsch;;49,653889;8,5675;1423;1423;MDT;MDT;i;u
-W0611;6;Losheim;;49,509777;6,756679;1599;1599;MDT;MDT;ei;au
-W0612;6;Losheim;;49,509777;6,756679;1590;1590;MDT;MDT;;
+W0611;6;Losheim;;49,509777;6,756679;1599;1599;WMD;MDT;ei;au
+W0612;6;Losheim;;49,509777;6,756679;1590;1590;WMD;MDT;;
 W0613;1;Loßburg Schemberg Biechlinsberg Renharzow;;48,411389;8,453056;1539;1539;WOD;Schwaben;;u_au
 W0614;2;Lössenich (bei Münstereifel);;50,672222;6,669167;1529;1529;WMD;WMD;ei;au
 W0615;3;Lottum;;51,44;6,11;1428;1428;NDT;Westfalen;;
@@ -604,11 +604,11 @@ W0617;4;Luszhart bei Bruchsal;;49,1243;8,5979;1434;1434;WOD;Schwaben;;
 W0618;5;Lutter Brunn (bei Belfort);;47,466111;7,381111;1450;1450;Elsass;Elsass;ei;au
 W0619;4;Lutterbach;;47,75972222;7,280555556;1401;15. Jh. Anfang;Elsass;Elsass;i;u
 W0620;4;Lützelau FAKE (Werkmüller 1972: 163);;;;NN;NN;;;;
-W0621;2;Luxem bei Düren, Zülpich;;50,319444;7,106667;1544;1544;WMD;WMD;ei;au
+W0621;2;Luxem bei Düren, Zülpich;Lüxheim;50,765;6,630;1544;1544;WMD;WMD;ei;au
 W0622;2;Luxingen (Eifel);Lissingen;50,21599;6,63678;1563;1563;WMD;WMD;ei;
 W0623;2;Lymersdorf = Leimersdorf bei Remagen;;50,585245;7,133571;1559;1559;WMD;WMD;;
 W0624;5;Magdenau;;47,40160262;9,17066575;1450;15. Jh.;CH;CH;;u
-W0625;6;Maikammer;;49,30638889;8,129444444;1577;1577;MDT;MDT;;au
+W0625;6;Maikammer;;49,30638889;8,129444444;1577;1577;WMD;MDT;;au
 W0626;1;Mainz;;50;8,271111111;NN;NN;WMD;WMD;;
 W0627;1;Mainz FAKE (Werkmüller 1972: 162);;50;8,271111111;1401;Anfang 15. Jh.;;;;
 W0628;3;Malching;;48,31;13,19;1350;14. Jh.;OOD;Baiern;;
@@ -651,7 +651,7 @@ W0664;4;Mittelwir bei Sigolsheim;;48,150833;7,319444;1585;1585;Elsass;Elsass;i;
 W0665;5;Mockstadt;;50,332994;8,944447;1663;1663;MDT;Hessen;ei;au
 W0666;5;Moelinbach (bei Rheinfelden und Mumpf);;47,58152;7,83746;1594;1594;CH;CH;i;au
 W0667;1;Molkirch bei Berse und Haslach;;48,5072;7,3861;1548;1548;Elsass;Elsass;;u_au
-W0668;3;Monre;;50,79;10,1;1457;1457;MDT;Thüringen;;
+W0668;3;Monre;Großmonra;51,217;11,300;1457;1457;;Thüringen;;
 W0669;2;Montcler;Burg Montclair;49,495917;6,5575;1521;1521;WMD;WMD;i;
 W0670;2;Monzel bei Osan (Mosel);;49,921667;6,955278;1594;1594;WMD;WMD;;
 W0671;1;Mörfeld bei Darmstadt;;49,975827;8,567896;NN;NN;MDT;MDT;ei;
@@ -680,7 +680,7 @@ W0694;6;Naeher-Memmingen;;48,8375;10,446111;1650;Abschrift 17. Jh. Z.T. 1366;WOD
 W0695;2;Nalbach;;49,378889;6,788056;1532;1532;WMD;WMD;ei;
 W0696;5;Nanstuhl Nanstein heute Landstuhl;Landstuhl;49,412222;7,572222;NN;NN;WMD;WMD;ei;
 W0697;4;Neubamberg bei Alzey;;49,79837;7,9224;1450;15. Jh.;WMD;WMD;i;u
-W0698;3;Naumburg;;51,247222;9,164722;1465;1465;MDT;Hessen;;au
+W0698;3;Naumburg;Naumburg (Nidderau);50,250;8,870;1465;1465;MDT;Hessen;;au
 W0699;2;Neef (Eifel);;50,091667;7,139167;1653;1653;WMD;WMD;ei;
 W0700;1;Neftenbach bei Winterthur;;47,528611;8,668328;NN;NN;CH;CH;i;
 W0701;4;Neuenzelle;Kloster Neuenzell (Unteribach);47,734041;8,068312;1350;14. Jh.;WOD;Schwarzwald;i;u
@@ -701,7 +701,7 @@ W0715;1;Niderneggenheim;Sausenberg;47,73795;7,6892;NN;NN;WOD;Schwarzwald;i;
 W0716;4;Nieder- und Mättmenhasle;;47,47135;8,48654;1436;1436;CH;CH;i;u
 W0717;6;Nieder-Altertheim bei Würzburg;;49,729722;9,743889;1420;1420;MDT;Franken;i;
 W0718;4;Niederburnhaupt;;47,71777778;7,161666667;1382;1382;Elsass;Elsass;i;u
-W0719;1;Niederdreiss;;50,59511;7,6286;1622;1622;MDT;MDT;i_ei;au
+W0719;1;Niederdreiss;;50,59511;7,6286;1622;1622;WMD;MDT;i_ei;au
 W0720;3;Niederernst;;50,144722;7,225278;1584;1584;WMD;Moselfränkisch;ei;au
 W0721;2;Niederfell (Mosel);;50,290556;7,463056;NN;NN;WMD;WMD;ei;
 W0722;2;Niedermendig;Mendig;50,374444;7,280833;1382;1382;WMD;WMD;i;
@@ -737,7 +737,7 @@ W0752;3;Obergundershausen;;50,15;7,49;1771;Abschrift 1771;WMD;WMD;ei;au
 W0753;1;Oberhachental;Ferrette;47,493889;7,315833;NN;NN;Elsass;Elsass;i;
 W0754;4;Oberhausen;;47,49;9;1393;1393;CH;CH;i_ei;u
 W0755;4;Oberhergheim;;47,966389;7,395278;1390;Ende 14. Jh.;Elsass;Elsass;i_ei;
-W0756;4;Oberhilbersheim bei Bingen;;49,899722;8,028889;NN;NN;MDT;MDT;;
+W0756;4;Oberhilbersheim bei Bingen;;49,899722;8,028889;NN;NN;WMD;MDT;;
 W0757;6;Obermendig (bei Mendig);;50,374444;7,280833;1452;1452;WMD;WMD;i_ei;
 W0758;3;Obernaula;Oberaula;50,858056;9,470833;1462;1462;MDT;Hessen;ei;
 W0759;4;Oberroden;;49,975278;8,83;1550;16. Jh.;MDT;MDT;i;
@@ -758,7 +758,7 @@ W0773;4;Ollheim (zwischen Bonn und Euskirchen);;50,686944;6,893889;NN;NN;WMD;WMD
 W0774;5;Olvisheim;;48,696944;7,675833;1493;1493;Elsass;Elsass;i_ei;u
 W0775;5;Olvisheim;;48,696944;7,675833;1550;Abschrift 16. Jh.;Elsass;Elsass;i;
 W0776;4;Oppenau;;48,47361111;8,159444444;1450;15. Jh.;WOD;Schwaben;ei;au
-W0777;1;Örbach bei Dierdorf;;50,548889;7,659444;1480;1480;MDT;MDT;;
+W0777;1;Örbach bei Dierdorf;;50,548889;7,659444;1480;1480;WMD;MDT;;
 W0778;3;Orenofen (an der Kill);;49,897028;6,652581;1550;1550;WMD;WMD;ei;
 W0779;3;Öringen;Öringen;49,2;9,5;1253;1253;MDT;Franken;i;
 W0780;1;Örlikon;;47,410281;8,544459;NN;NN;CH;CH;;
@@ -769,7 +769,7 @@ W0784;1;Ossingen bei Andelfingen;;47,613054;8,727215;1601;1601;CH;CH;;u
 W0785;1;Ossingen bei Andelfingen;;47,613054;8,727215;NN;NN;CH;CH;;u
 W0786;1;Osthausen bei Benfelden und Erstein;;48,402778;7,643056;NN;NN;Elsass;Elsass;;u
 W0787;1;Ottenheim Ichenheim bei Mahlberg;;48,375556;7,762222;1452;1452;WOD;Schwarzwald;;u
-W0788;1;Otterberg (bei Kaiserslautern);;49,504444;7,771111;1550;16. Jh.;MDT;MDT;ei;au
+W0788;1;Otterberg (bei Kaiserslautern);;49,504444;7,771111;1550;16. Jh.;WMD;MDT;ei;au
 W0789;5;Ottersheim Immesheim (bei Harxheim);;49,625556;8,108333;NN;NN;WMD;WMD;;au
 W0790;3;Ötting;Etting;48,805556;11,404444;1577;1577;OOD;Baiern;ei;
 W0791;2;Palzel und Dilmar;;49,566111;6,371944;NN;NN;WMD;WMD;ei;
@@ -827,7 +827,7 @@ W0843;4;Regisheim;;47,897222;7,355833;1303;1303;Elsass;Elsass;;u
 W0844;5;Reichartshausen;;49,35694444;8,944444444;1561;1561;WOD;Baden;ei;
 W0845;4;Reichenburg;;47,169717;8,974722;1536;1536;CH;CH;;u
 W0846;6;Reichswald bei Nürnberg;;49,49712;11,184769;1294;1294;MDT;Franken;;au
-W0847;1;Reingau;;49,979021;7,923435;1487;1487;MDT;MDT;;
+W0847;1;Reingau;;49,979021;7,923435;1487;1487;WMD;MDT;;
 W0848;1;Reingau;;49,979021;7,923435;1324;1324;WMD;WMD;;
 W0849;1;Reingau Landrecht;;49,979021;7,923435;1390;Ende 14. Jh.;WMD;WMD;i;u_au
 W0850;4;Reiningen;;47,750556;7,231389;1581;1581;Elsass;Elsass;ei;au
@@ -838,7 +838,7 @@ W0854;6;Remlingen bei Wertheim;;49,804444;9,694167;1409;1409;MDT;Franken;ei;au
 W0855;2;Retterand (bei Mayen);;50,272011;7,015444;NN;NN;WMD;WMD;;
 W0856;2;Rhaunen;;49,864722;7,343056;NN;NN;WMD;WMD;ei;
 W0857;1;Rheinau bei Schaffhausen;;47,64416;8,60398;NN;NN;CH;CH;ei;
-W0858;4;Rheingau Land;;49,979021;7,923435;1324;1324;MDT;Hessen;;
+W0858;4;Rheingau Land;;49,979021;7,923435;1324;1324;WMD;Hessen;;
 W0859;6;Rhense Hundsrück;;50,280489;7,618111;NN;NN;WMD;WMD;ei;
 W0860;5;Ribeauvillé;;48,19527778;7,318333333;1580;1580;Elsass;Elsass;;
 W0861;4;Richisheim Rixheim;;47,748611;7,404444;1532;1532;Elsass;Elsass;i;
@@ -850,7 +850,7 @@ W0866;5;Riehen bei Basel;;47,58482;7,64993;1413;1413;CH;CH;i;u
 W0867;4;Riespach;;47,540556;7,287778;1390;Ende 14. Jh.;Elsass;Elsass;i;
 W0869;3;Rietberg;;51,8081;8,42766;1697;1697;NDT;Westfalen;ei;au
 W0870;2;Rievenich (Mosel);;49,8775;6,846111;NN;NN;WMD;WMD;;au
-W0871;3;Rimsbach (bei Merzig);Reimsbach;49,450662;6,766505;1558;1558;MDT;Hessen;;au
+W0871;3;Rimsbach (bei Merzig);Reimsbach;49,450662;6,766505;1558;1558;WMD;Hessen;;au
 W0872;2;Riol und Velle (Mosel);;49,793333;6,791389;1537;1537;WMD;WMD;ei;au
 W0873;2;Rissenthal (Saar);;49,466667;6,754444;1620;1620;WMD;WMD;ei;
 W0874;5;Rittershofen;;48,90361111;7,951666667;1385;1385;Elsass;Elsass;i;u
@@ -868,7 +868,7 @@ W0885;6;Rotenfels bei Lohr und Wertheim;;49,890296;9,59018;1494;1494;MDT;Franken
 W0886;5;Rotmonten;;47,44174;9,38066;1383;1383;CH;CH;i;u
 W0887;6;Rotweil;;48,168056;8,624722;1434;1434;WOD;Schwaben;i_ei;
 W0888;6;Rotweil;;48,168056;8,624722;1574;1574;WOD;Schwaben;ei;
-W0889;1;Rotzenhain;Rotenhain;50,600833;7,8825;1537;1537;MDT;MDT;ei;au
+W0889;1;Rotzenhain;Rotenhain;50,600833;7,8825;1537;1537;WMD;MDT;ei;au
 W0890;2;Rüdesheim;;49,979021;7,923435;NN;NN;WMD;WMD;;
 W0891;5;Ruffach;;47,957778;7,297778;1349;1349;Elsass;Elsass;i_ei;u
 W0892;4;Rümlang;;47,453608;8,53333;1503;1503;CH;CH;i;u
@@ -878,7 +878,7 @@ W0895;1;Ruseck (Aargau);Aue Rüssegg;47,212555;8,399435;1423;1423;CH;CH;i;u
 W0896;2;Saarbrücken;;49,23265;6,99619;1557;1557;WMD;WMD;ei;au
 W0897;6;Sabershausen (bei Castellaun);;50,12;7,412222;1537;1537;WMD;WMD;i;
 W0898;5;Saint Jean des Choux;Saint-Jean-Saverne;48,770278;7,361111;1413;1413;Elsass;Elsass;ei;au
-W0899;3;Sal;Remigiusberg;49,521567;7,438881;1487;1487;MDT;Franken;ei;
+W0899;3;Sal;Remigiusberg;49,521567;7,438881;1487;1487;WMD;Franken;ei;
 W0900;2;Salmenror (Esch);;49,927778;6,848333;1561;1561;WMD;WMD;ei;
 W0901;3;Salzschlirf;;50,62;9,51;1506;1506;MDT;Hessen;i_ei;
 W0902;3;Salzschlirf;;50,62;9,51;1748;1748;MDT;Hessen;ei;
@@ -899,8 +899,8 @@ W0916;3;Schaumburg;;52,29;9,21;1720;1720;NDT;Niedersachsen;;
 W0917;2;Scheidweiler (Mosel);Kloster Springiersbach;50,02522;7,069454;1506;1506;WMD;WMD;ei;au
 W0918;1;Scherwiller;;48,2875;7,417778;NN;NN;Elsass;Elsass;ei;au
 W0919;5;Schiersfeld;;49,69429167;7,763863889;1359;1359;WMD;WMD;ei;au
-W0920;5;Schifferstadt;;49,38611111;8,376111111;1642;Abschrift 1642;MDT;MDT;ei;au
-W0921;5;Schifferstadt;;49,38611111;8,376111111;1501;1501;MDT;MDT;ei;u
+W0920;5;Schifferstadt;;49,38611111;8,376111111;1642;Abschrift 1642;WMD;MDT;ei;au
+W0921;5;Schifferstadt;;49,38611111;8,376111111;1501;1501;WMD;MDT;ei;u
 W0922;2;Schillingen Waldweiler;;49,634261;6,784994;1549;1549;WMD;WMD;;au
 W0923;3;Schlanders am Etsch;;46,633333;10,766667;1400;1400;OOD;Tirol;ei;au
 W0924;3;Schlechtenwegen;;50,54;9,43;1417;1417;MDT;Hessen;i;
@@ -976,7 +976,7 @@ W0994;4;St. Lükart;;47,596667;7,222222;1354;1354;Elsass;Elsass;i;u
 W0995;4;St. Lükart;;47,596667;7,222222;1772;1772;Elsass;Elsass;ei;
 W0996;6;St. Trudbert;;47,8638;7,8032;1450;15. Jh.;WOD;Schwarzwald;i;u
 W0997;1;Stäfa am Zürcher See;;47,241941;8,722496;1450;15. Jh.;CH;CH;i;
-W0998;1;Steimel;;50,617778;7,627778;1670;1670;MDT;MDT;ei;
+W0998;1;Steimel;;50,617778;7,627778;1670;1670;WMD;MDT;ei;
 W0999;5;Steinach (St. Gallen);;47,499998;9,433337;1462;1462;CH;CH;;u
 W1000;3;Steinbach;;50,55;8,78;1492;1492;MDT;Hessen;;au
 W1001;5;Steinbach am Donnersberg;;49,597722;7,956078;1566;1566;WMD;WMD;i;
@@ -989,7 +989,7 @@ W1007;4;Steinwedel;;52,410003;9,990508;1512;1512;NDT;Niedersachsen;;u
 W1008;4;Steinwedel Wald;;52,410003;9,990508;1558;1558;NDT;Niedersachsen;;au
 W1009;3;Steinwendel, Steinwendler Wald;;52,410003;9,990508;1530;1530;NDT;Niedersachsen;;au
 W1010;5;Sternatingen;Bodman-Ludwigshafen;47,79927;9,03526;1443;1443;WOD;Schwarzwald;i;u
-W1011;5;Stetten;;49,671944;8,093889;1521;1521;MDT;Hessen;;
+W1011;5;Stetten;;49,671944;8,093889;1521;1521;WMD;Hessen;;
 W1012;6;Stetten (bei Hartheim);Hardheim;49,612;9,472;1409;1409;MDT;Franken;;
 W1013;6;Stetten (bei Hartheim);Hardheim;49,612;9,472;1422;1422;MDT;Franken;;u
 W1014;1;Stollhofen;;48,766034;8,049202;NN;NN;WOD;Baden;;
@@ -998,7 +998,7 @@ W1016;1;Strassheim;Straßenheim (bei Mannheim);49,51296;8,576583;1484;1484;MDT;M
 W1017;1;Strassheim;?;49,51296;8,576583;1533;1533;MDT;Schwarzwald;ei;au
 W1018;3;Strohn (Eifel);;50,11;6,92;1510;1510;WMD;Moselfränkisch;i;
 W1019;5;Struth;;47,535;7,243;1585;1585;Elsass;Elsass;i;
-W1020;6;Struth bei Kirn;Oberstein (Idar-Oberstein);49,704;7,326121;1565;1565;MDT;MDT;ei;
+W1020;6;Struth bei Kirn;Oberstein (Idar-Oberstein);49,704;7,326121;1565;1565;WMD;MDT;ei;
 W1021;3;Stumm;;47,29;11,89;1450;15. Jh.;OOD;Tirol;ei;au
 W1022;4;Sulzbach;Soppe-le-Bas;47,717222;7,089444;1507;1507;Elsass;Elsass;ei;
 W1023;1;Sulzbach;Sulzbach (Taunus);50,133056;8,528889;1408;1408;MDT;MDT;ei;
@@ -1018,7 +1018,7 @@ W1037;1;Tanneg und Fischingen (Thurgau);;47,4282;8,947;1432;1432;CH;CH;i;u
 W1038;4;Tätwil Aargau;;47,45259;8,28515;1456;1456;CH;CH;i;u
 W1039;2;Tavern bei Grevenmachern;;49,679433;6,449722;1680;1680;WMD;WMD;;
 W1040;2;Temmels;;49,69;6,462778;1594;1594;WMD;WMD;ei;au
-W1041;1;Tettingen;Döttingen;47,57103;8,25628;NN;NN;WOD;Baden;;u
+W1041;1;Tettingen;Döttingen;47,57103;8,25628;NN;NN;CH;Baden;;u
 W1042;4;Thalweil;;47,29142;8,56556;1390;14. Jh. Ende;CH;CH;;u
 W1043;1;Thalweis, Oberrieden, Langnau;;47,29142;8,56556;1572;1572;CH;CH;;u
 W1044;4;Thayngen bei Schaffhausen;;47,746827;8,708725;1444;1444;CH;CH;i;u
@@ -1090,7 +1090,7 @@ W1110;1;Waldau bei Espach;Waldau (Titisee-Neustadt);47,9815;8,16383;NN;NN;WOD;Ba
 W1111;2;Waldesch;;50,2825;7,545;1722;1722;WMD;WMD;ei;
 W1112;1;Waldolvisheim;Waldolwisheim;48,717;7,433;1612;1612;Elsass;Elsass;ei;
 W1113;5;Wallhaben (bei Landstuhl);;49,316944;7,527222;1585;1585;WMD;WMD;ei;
-W1114;1;Walmenach (bei Goarshansen);;50,165833;7,813056;NN;NN;MDT;MDT;ei;
+W1114;1;Walmenach (bei Goarshansen);;50,165833;7,813056;NN;NN;WMD;MDT;ei;
 W1115;2;Walmersheim (Mosel/Eifel);;50,203889;6,529444;NN;NN;WMD;WMD;ei;au
 W1116;2;Walmünster (Saar);;49,2428;6,5081;1497;1497;WMD;WMD;ei;au
 W1117;2;Walsdorf;;50,279819;6,708206;1514;1514;WMD;WMD;;au
@@ -1114,7 +1114,7 @@ W1134;2;Weidelbach;Altweidelbach;49,995189;7,566375;NN;NN;WMD;WMD;ei;
 W1135;4;Weidenhahn;;50,547222;7,838611;1578;1578;WMD;WMD;ei;au
 W1136;5;Weidenthal (bei Kaiserslautern und Neustadt);;49,423889;7,990833;1448;1448;WMD;WMD;ei;au
 W1137;2;Weier (bei Zingsheim);;50,53779;6,651492;NN;NN;WMD;WMD;ei;au
-W1138;5;Weil bei Riehen;;47,593294;7,611741;1413;1413;CH;CH;i;u
+W1138;5;Weil bei Riehen;;47,593294;7,611741;1413;1413;WOD;CH;i;u
 W1139;6;Weiler zwischen Lindau und Immenstadt;;47,583333;9,933333;1532;1532;WOD;Schwaben;ei;u
 W1140;5;Weilerbach Ramstein Steinwenden;;49,481389;7,632222;NN;NN;WMD;WMD;;au
 W1141;2;Weilerswist bei Lechenich;;50,7525;6,837778;NN;NN;WMD;WMD;ei;au
@@ -1147,11 +1147,11 @@ W1167;4;Wigoltingen;;47,59999722;9,016655556;1403;1403;CH;CH;;u
 W1168;2;Wildenburg (Eifel);;50,461971;6,494089;1650;17.Jh.;WMD;WMD;ei;au
 W1169;5;Wildenhaus (bei Wallenstadt);;47,199994;9,349999;NN;NN;CH;CH;;au
 W1170;3;Wildenschönau;;47,44;12,04;1440;1440;OOD;Baiern;ei;au
-W1171;5;Wilgartswiesen;;49,20916667;7,879444444;NN;NN;MDT;MDT;;au
+W1171;5;Wilgartswiesen;;49,20916667;7,879444444;NN;NN;WMD;MDT;;au
 W1172;4;Wilr Wir Weiler im Thal;Wihr-au-Val;48,053333;7,205556;1490;Ende 15. Jh.;Elsass;Elsass;;
 W1174;3;Wimberg;;48,28;15,06;1566;vor 1567;OOD;Baiern;i_ei;au
 W1175;3;Wincheringen (Mosel);;49,607411;6,423947;1550;16. Jh.;WMD;WMD;i_ei;au
-W1176;1;Winden;;50,339722;7,8325;1658;1658;MDT;MDT;ei;au
+W1176;1;Winden;;50,339722;7,8325;1658;1658;WMD;MDT;ei;au
 W1177;6;Winhering bei Neuötting;;48,266667;12,65;1402;zwischen 1402 und 1450;OOD;Baiern;ei;au
 W1178;6;Winhering bei Neuötting;;48,266667;12,65;1594;1594;OOD;Baiern;;au
 W1179;3;Winnerod;;50,607778;8,863889;1561;1561;MDT;Hessen;ei;
