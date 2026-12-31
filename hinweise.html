@@ -27,12 +27,12 @@
   <h2>Zitierweise</h2>
   <p>Bitte zitieren Sie die Datenbank wie folgt:</p>
   <p class="zitat">
-    Schäfer, Lea (2026): dat_weise – Datenbank gemeinfreier Weistumseditionen des 19. Jahrhunderts, Version 0.9.2. Universität Bamberg.
+    Schäfer, Lea (2026): dat_weise – Datenbank gemeinfreier Weistumseditionen des 19. Jahrhunderts, Version 0.9.4. Universität Bamberg.
     <a href="https://weistuemer.github.io">https://weistuemer.github.io</a>.
   </p>
   <p>Einzelne Weistümer bitte zuerst nach der Edition und danach nach der Datenbank nachweisen:</p>
   <p class="zitat">
-    Weistum von [Ort] ([Jahr]), in: [Edition, Band, Seite]; zitiert nach [Akronym] v0.9.1,
+    Weistum von [Ort] ([Jahr]), in: [Edition, Band, Seite]; zitiert nach [Akronym] v0.9.4,
     ID <code>weistum_band3_218</code>.
   </p>
 </section>
@@ -101,6 +101,9 @@
   <p>Der Filter <b>„Region“</b> arbeitet jetzt mit 21 Großräumen (z. B. „Mosel und Kurtrier“, „Württemberg und Schwaben“, „Tirol und Salzburg“) statt mit den über 1.000 verschiedenen Regionsangaben der Editionen. Die Großräume werden automatisch aus der ursprünglichen Angabe (Feld „region“) abgeleitet, bei fehlender oder unklarer Angabe aus den Koordinaten benachbarter Einträge; sie sind ein Hilfsmittel zur Orientierung und kein historisches Urteil. Die ursprüngliche Angabe bleibt sichtbar und durchsuchbar; im CSV-Export steht der Großraum in der Spalte „region_gross“.</p>
   <p>Der Filter <b>„Edition: nur Dubletten und Überschneidungen“</b> zeigt alle Stücke, die in mehr als einer Edition stehen, jeweils beide Fassungen (also auch die Grimm-Seite). Die Verknüpfung ist automatisch erzeugt und ungeprüft; bei einem Grimm-Stück steht unter dem Titel, wo es noch gedruckt ist.</p>
 
+  <h2>Seitenangaben bei Grimm (Version 0.9.4, Dezember 2026)</h2>
+  <p>Bei 852 Einträgen aus Grimm Bd. 1, 2 und 4 stimmte die Seitenangabe nicht mit der gedruckten Seite überein, weil die Seiten der Scan-Dateien gezählt worden waren. Sie wurden anhand der Seitenzahlen im Druck korrigiert (Bd. 1 ab S. 322, Bd. 2 durchgehend, Bd. 4 ab S. 668); bei einem Eintrag aus Bd. 3 wurde ein Zahlendreher berichtigt. Seitenverweise in den Anmerkungen (Feld „notizen“) wurden nicht geändert und können noch die alte Zählung enthalten. Im verwendeten Scan von Bd. 4 fehlen die S. 785–800; die dort gedruckten Stücke fehlen daher in der Datenbank.</p>
+
   <h2>Kartennavigation</h2>
   <p>Ein Klick auf einen Ort auf der Karte filtert die Einträge automatisch auf diesen Ort. Der Marker wird hervorgehoben.</p>
 
@@ -112,7 +115,7 @@
 
 <footer>
   <p class="footer-text">
-    Version 0.9.2 (2026) © <a href="https://lea-schaefer.de">Lea Schäfer</a> – Universität Bamberg<br>
+    Version 0.9.4 (2026) © <a href="https://lea-schaefer.de">Lea Schäfer</a> – Universität Bamberg<br>
     Grafik im Header: Ausschnitt aus 
     <a href="https://de.wikipedia.org/wiki/Twingherrenstreit#/media/Datei:Deutsche_Geschichte5-311.jpg" target="_blank">
       „Gericht zu Bern“ (Diebold Schilling, 1483, Gemeinfrei)

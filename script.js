@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // und Detailangaben kommen in Häppchen (daten/d_NNN.json) – zuerst die Häppchen,
     // die gerade angezeigt werden, danach der Rest im Hintergrund.
     const PAGE = 50;                 // so viele Einträge pro "Mehr anzeigen"
-    const VERSION = "0.93"; // Datenversion (0.9.3: Dubletten bestätigt, Üsingen/Jesingen korrigiert)
+    const VERSION = "0.94"; // Datenversion (0.9.4: Seitenangaben Grimm Bd. 1, 2 und 4 korrigiert)
     let nChunks = 0, nChunksGeladen = 0;
     const chunkPromises = {};
     let currentList = [], shown = 0, currentHighlight = null;
