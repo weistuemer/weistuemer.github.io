@@ -1,0 +1,23 @@
+
+Family: binomial 
+Link function: logit 
+
+Formula:
+Diph_Bin ~ Lexem_fac + te(X_num, Y_num, Jahr_num, by = Lexem_fac)
+
+Parametric coefficients:
+              Estimate Std. Error z value Pr(>|z|)    
+(Intercept)     1.6204     0.4635   3.496 0.000473 ***
+Lexem_facWein  -1.0593     0.5511  -1.922 0.054592 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                                         edf Ref.df Chi.sq  p-value    
+te(X_num,Y_num,Jahr_num):Lexem_facHaus 25.69  32.28  85.06 1.14e-06 ***
+te(X_num,Y_num,Jahr_num):Lexem_facWein 19.95  23.87 159.92  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.531   Deviance explained = 49.9%
+-REML = 317.81  Scale est. = 1         n = 920

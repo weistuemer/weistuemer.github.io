@@ -1,0 +1,45 @@
+=== WEIN ===
+
+Family: binomial 
+Link function: logit 
+
+Formula:
+Diph_Bin ~ te(X_num, Y_num, Jahr_num, d = c(2, 1))
+
+Parametric coefficients:
+            Estimate Std. Error z value Pr(>|z|)  
+(Intercept)   0.3565     0.1620     2.2   0.0278 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                           edf Ref.df Chi.sq p-value    
+te(X_num,Y_num,Jahr_num) 24.83  33.09  163.9  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.477   Deviance explained =   44%
+-REML = 254.42  Scale est. = 1         n = 591
+
+=== HAUS ===
+
+Family: binomial 
+Link function: logit 
+
+Formula:
+Diph_Bin ~ te(X_num, Y_num, Jahr_num, d = c(2, 1))
+
+Parametric coefficients:
+            Estimate Std. Error z value Pr(>|z|)  
+(Intercept)   1.0658     0.4534   2.351   0.0187 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                           edf Ref.df Chi.sq  p-value    
+te(X_num,Y_num,Jahr_num) 27.79  37.44  93.09 1.75e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.667   Deviance explained = 64.2%
+-REML = 104.14  Scale est. = 1         n = 329
