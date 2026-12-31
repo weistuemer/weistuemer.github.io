@@ -1,0 +1,56 @@
+Weistümer 1247 | Wein 864 | Haus 661 | beide 428 | mind. eines 1097 | keines 150
+mit Koordinaten: alle 1240 Wein 861 Haus 658
+Zeit: [('1200-1249', 1), ('1250-1299', 9), ('1300-1349', 48), ('1350-1399', 86), ('1400-1449', 155), ('1450-1499', 218), ('1500-1549', 184), ('1550-1599', 184), ('1600-1649', 50), ('1650-1699', 39), ('1700-1749', 8), ('1750-1800', 7)] undatiert 258
+Wein Koordinaten und Jahr: mit Mischformen 684 ohne 626
+   NDT gesamt 19 datiert 16 {'i': 11, 'ei': 5} nur Monophthong im 16. Jh. 8 ab 1600 1
+   OOD gesamt 24 datiert 14 {'ei': 13, 'i_ei': 1} nur Monophthong im 16. Jh. 0 ab 1600 0
+Haus Koordinaten und Jahr: mit Mischformen 569 ohne 539
+   NDT gesamt 55 datiert 45 {'au': 27, 'u': 17, 'u_au': 1} nur Monophthong im 16. Jh. 12 ab 1600 0
+   OOD gesamt 25 datiert 17 {'au': 17} nur Monophthong im 16. Jh. 0 ab 1600 0
+
+Band | n Wein | % diph | n Haus | % diph
+1 | 142 | 36 | 111 | 28
+2 | 204 | 79 | 119 | 90
+3 | 105 | 63 | 98 | 73
+4 | 115 | 32 | 121 | 30
+5 | 132 | 52 | 102 | 50
+6 | 99 | 74 | 78 | 81
+
+Bearbeiterperiode (Bände 5-6 gegenüber 1-4), ohne oobd. und nd.
+                n  anteil  jahr_median
+reg    spaet                          
+CH     0       50    0.06       1460.0
+       1       25    0.08       1431.0
+Elsass 0       67    0.30       1420.0
+       1       36    0.50       1498.5
+MDT    0       83    0.55       1469.0
+       1       32    0.84       1494.0
+WMD    0      206    0.75       1534.0
+       1       59    0.68       1546.0
+WOD    0       20    0.05       1396.0
+       1       21    0.71       1495.0
+Wein Region+Jahr: N=599 OR=1.72 [1.05; 2.81] p=0.031
+Wein Region+Jahr-Spline+Lage: N=597 OR=1.45 [0.84; 2.48] p=0.180
+                n  anteil  jahr_median
+reg    spaet                          
+CH     0       73    0.07       1456.0
+       1       36    0.11       1449.5
+Elsass 0       53    0.26       1420.0
+       1       17    0.59       1490.0
+MDT    0       58    0.66       1484.0
+       1       27    0.78       1478.0
+WMD    0      128    0.88       1540.0
+       1       41    0.85       1537.0
+WOD    0       21    0.14       1397.0
+       1       27    0.63       1495.0
+Haus Region+Jahr: N=481 OR=2.04 [1.10; 3.75] p=0.023
+Haus Region+Jahr-Spline+Lage: N=479 OR=1.29 [0.63; 2.63] p=0.489
+
+SNCT mit Permutation nur innerhalb der Bände (1000x)
+Wein alle Nachbarn: N=626 beobachtet 71.7 | Permutation 55.2 (51.1-58.9), erreicht 0
+Wein Nachbarn aus demselben Band: N=626 beobachtet 72.4 | Permutation 57.2 (54.2-60.4), erreicht 0
+Haus alle Nachbarn: N=539 beobachtet 80.0 | Permutation 58.6 (55.0-63.6), erreicht 0
+Haus Nachbarn aus demselben Band: N=539 beobachtet 79.0 | Permutation 62.2 (59.4-65.9), erreicht 0
+
+Weistümer 1400-1599 mit beiden Lexemen: 261, beide diph. 146, beide mono. 102, nur Wein diph. 5, nur Haus diph. 8, McNemar p=0.58
+Kreuzkorrelation der differenzierten 20-Jahres-Reihen: {-3: -0.02, -2: 0.12, -1: -0.1, 0: 0.56, 1: -0.02, 2: -0.31, 3: 0.3}
