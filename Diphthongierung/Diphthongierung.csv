@@ -600,7 +600,7 @@ W0613;1;Loßburg Schemberg Biechlinsberg Renharzow;;48,411389;8,453056;1539;1539
 W0614;2;Lössenich (bei Münstereifel);;50,672222;6,669167;1529;1529;WMD;WMD;ei;au
 W0615;3;Lottum;;51,44;6,11;1428;1428;NDT;Westfalen;;
 W0616;1;Lussheim am Rhein bei Speyer;;49,299722;8,5;1516;1516;WMD;WMD;i;
-W0617;4;Luszhart bei Bruchsal;;49,1243;8,5979;1434;1434;WOD;Schwaben;;
+W0617;4;Luszhart bei Bruchsal;;49,1243;8,5979;1434;1434;MDT;Schwaben;;
 W0618;5;Lutter Brunn (bei Belfort);;47,466111;7,381111;1450;1450;Elsass;Elsass;ei;au
 W0619;4;Lutterbach;;47,75972222;7,280555556;1401;15. Jh. Anfang;Elsass;Elsass;i;u
 W0620;4;Lützelau FAKE (Werkmüller 1972: 163);;;;NN;NN;;;;
@@ -715,7 +715,7 @@ W0729;2;Niederweis;;49,870556;6,4675;1497;1497;WMD;WMD;ei;
 W0731;3;Nienburg;;52,63851;9,20601;NN;NN;NDT;Westfalen;;au
 W0732;6;Nohn Eifel;;50,330278;6,786667;1586;1586;WMD;WMD;ei;
 W0733;1;Nordenstat bei Wiesbaden;;50,063889;8,343056;1426;1426;MDT;MDT;ei;au
-W0734;6;Nordheim bei Heilbron;;49,108611;9,128611;1495;1495;WOD;Schwaben;i;u
+W0734;6;Nordheim bei Heilbron;;49,108611;9,128611;1495;1495;MDT;Schwaben;i;u
 W0735;3;Nortrupp bei Osnabrück;;52,28;8,04;1577;1577;NDT;Westfalen;;
 W0736;1;Nothalden (bei Andlau);;48,352222;7,419722;NN;NN;Elsass;Elsass;i;
 W0737;2;Numagen;Neumagen (Mosel);49,85951;6,89762;NN;NN;WMD;WMD;ei;
@@ -824,7 +824,7 @@ W0840;2;Rech;bei Metloch;49,448611;6,61;1529;1529;WMD;WMD;ei;au
 W0841;1;Rechtenbach;;47,982778;7,963889;NN;NN;WOD;Baden;;
 W0842;1;Regensberg;;47,484164;8,438887;1501;1501;CH;CH;;u
 W0843;4;Regisheim;;47,897222;7,355833;1303;1303;Elsass;Elsass;;u
-W0844;5;Reichartshausen;;49,35694444;8,944444444;1561;1561;WOD;Baden;ei;
+W0844;5;Reichartshausen;;49,35694444;8,944444444;1561;1561;MDT;Baden;ei;
 W0845;4;Reichenburg;;47,169717;8,974722;1536;1536;CH;CH;;u
 W0846;6;Reichswald bei Nürnberg;;49,49712;11,184769;1294;1294;MDT;Franken;;au
 W0847;1;Reingau;;49,979021;7,923435;1487;1487;WMD;MDT;;
@@ -911,7 +911,7 @@ W0928;5;Schluechtern;Schlüchtern;50,347222;9,525556;1490;Ende 15. Jh;MDT;MDT;i_
 W0929;5;Schluechtern;Schlüchtern;50,347222;9,525556;NN;NN;MDT;MDT;i;
 W0930;5;Schluechtern;Schlüchtern;50,347222;9,525556;1405;1405;MDT;MDT;;
 W0931;5;Schneckenbund (ein Niedergericht im Amt Wil);Sonnental SG;47,45973;9,13947;1495;1495;CH;CH;i;u
-W0932;5;Schöllbronn;;48,895;8,420555556;1485;1485;WOD;Baden;;
+W0932;5;Schöllbronn;;48,895;8,420555556;1485;1485;MDT;Baden;;
 W0933;4;Schönau Sondergüter;;47,786667;7,894167;1352;1352;WOD;Schwaben;;u
 W0935;4;Schönau Todtnau Wiesenthal;;47,786667;7,894167;1519;1519;WOD;Schwaben;;au
 W0936;4;Schönau und Todtnau Wiesenthal;;47,786667;7,894167;1373;1373;WOD;Schwaben;;
