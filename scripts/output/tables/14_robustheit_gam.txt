@@ -1,0 +1,28 @@
+R version 4.6.2 (2026-10-29) | mgcv 1.9.4 
+
+== Wein N 626 | Orte 570 
+Basisprüfung (k.check):
+           k'    edf k-index p-value
+te(X,Y,J) 124 25.283   1.013   0.688
+Modell des Artikels te(X,Y,J): Devianz 43.2 % AIC 548.9 
+größere Basis k=c(40,7): Devianz 43.6 % AIC 552.6 
+additiv s(X,Y)+s(J): Devianz 41.8 % AIC 541.8 
+nur Zeit s(J): Devianz 23.8 % AIC 664.9 
+mit Zufallseffekt Ort: p(Raum-Zeit) < 0.001 | p(Ort) 0.1 
+10-fache Kreuzvalidierung nach Orten: richtig 79.6 % | häufigere Variante allein 54.8 % | AUC 0.87 
+
+== Haus N 539 | Orte 506 
+Basisprüfung (k.check):
+           k'    edf k-index p-value
+te(X,Y,J) 124 28.992   0.988    0.36
+Modell des Artikels te(X,Y,J): Devianz 61 % AIC 366.6 
+größere Basis k=c(40,7): Devianz 62.5 % AIC 359 
+additiv s(X,Y)+s(J): Devianz 57.6 % AIC 354 
+nur Zeit s(J): Devianz 29.9 % AIC 527.7 
+mit Zufallseffekt Ort: p(Raum-Zeit) < 0.001 | p(Ort) 0.5 
+10-fache Kreuzvalidierung nach Orten: richtig 84.2 % | häufigere Variante allein 56 % | AUC 0.93 
+
+== Kombiniertes Modell: N 1165 | Weistümer 830 | davon mit beiden Lexemen 335 
+Lexem (Wein gegenüber Haus), wie im Artikel: p = 0.011 
+Lexem (Wein gegenüber Haus), mit Zufallseffekt Weistum: p = 0.24 
+Raum-Zeit-Terme mit Zufallseffekt Weistum: p < 0.001 < 0.001 
